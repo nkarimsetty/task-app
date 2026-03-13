@@ -1,0 +1,17 @@
+# Node / frontend
+node_modules/
+dist/
+build/
+.env
+
+# Java / IntelliJ / backend
+target/
+*.class
+*.jar
+*.war
+.idea/
+*.iml
+out/
+
+# OS files
+.DS_Store
